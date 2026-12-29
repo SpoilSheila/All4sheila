@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="rating" content="adult">
+    <meta name="RATING" content="RTA-5042-1996-1400-1577-RTA">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Goddess Sheila — Official Tribute Shrine</title>
+    <meta name="description" content="Goddess Sheila — official tribute shrine: photo collection, tribute walls, First Home Fund, socials and inquiries.">
+    <meta name="theme-color" content="#0b0507">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Goddess Sheila — Official Tribute Shrine">
+    <meta property="og:description" content="Official tribute shrine: exclusive drops, tribute walls and a members-only chat with Goddess Sheila. 18+.">
+    <meta property="og:image" content="og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="og-image.jpg">
+    <link rel="preload" as="image" href="goddess-main.jpg">
+    <link rel="stylesheet" href="members.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Goddess Sheila">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.344.0/dist/umd/lucide.min.js"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: {
+                gold: { 300: '#FFB3C1', 400: '#FF4D6D', 500: '#D2042D', 600: '#A3001F', 700: '#6E0014' },
+                obsidian: { 950: '#0b0507', 900: '#14080c', 800: '#1b0d12', 700: '#2b1319' }
+            },
+            fontFamily: { cinzel: ['Cinzel', 'serif'], inter: ['Inter', 'sans-serif'] }
+        } } }
+    </script>
+    <style>
+        body { background-color: #0b0507; color: #E2E8F0; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .font-royal { font-family: 'Cinzel', serif; }
+        .gold-gradient-text { background: linear-gradient(135deg, #FFE3E8 0%, #FF4D6D 45%, #A3001F 80%, #FF4D6D 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass-panel { background: rgba(26, 9, 14, 0.75); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(210, 4, 45, 0.22); }
+        .glass-panel:hover { border-color: rgba(210, 4, 45, 0.5); }
+        ::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-track { background: #0b0507; } ::-webkit-scrollbar-thumb { background: #A3001F; border-radius: 4px; }
+        .like-btn { display:inline-flex; align-items:center; gap:.35rem; padding:.3rem .65rem; border-radius:9999px; background:rgba(9,9,11,.72); border:1px solid rgba(210,4,45,.45); color:#e8c45a; font-size:.75rem; backdrop-filter:blur(6px); transition:transform .15s; }
+        .like-btn:active { transform:scale(.92); }
+        .like-btn.is-liked { color:#ef4444; border-color:#ef4444; }
+        .like-btn.is-liked svg { fill:#ef4444; stroke:#ef4444; }
+        #cart-drawer.open { transform: translateX(0); }
+        section[id] { scroll-margin-top: 80px; }
+    </style>
+</head>
+<body class="selection:bg-gold-500 selection:text-white">
+
+<div id="age-gate" style="position:fixed;inset:0;z-index:100;background:#0b0507;display:flex;align-items:center;justify-content:center;padding:1.5rem;text-align:center;overflow-y:auto" role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="max-w-md w-full space-y-6">
+        <div class="w-16 h-16 mx-auto rounded-full border border-gold-500/60 flex items-center justify-center text-gold-400 font-royal text-xl font-bold">18+</div>
+        <h2 id="age-title" class="font-royal text-2xl sm:text-3xl font-extrabold gold-gradient-text">ADULTS ONLY</h2>
+        <p class="text-sm text-gray-300 leading-relaxed">This website contains adult content and is intended only for people who are 18 or older (or the age of majority where you live). By entering, you confirm that you are of legal age and that you choose to view adult material.</p>
+        <div class="space-y-3">
+            <button id="age-enter" type="button" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-sm">I am 18 or older &mdash; Enter</button>
+            <a href="https://www.google.com" rel="noopener noreferrer" class="block w-full py-3 rounded-xl border border-white/15 text-gray-400 hover:text-white font-royal uppercase tracking-wider text-xs">I am under 18 &mdash; Leave</a>
+        </div>
+    </div>
+</div>
+<script>
+(function () {
+  var g = document.getElementById('age-gate'), ok = false;
+  try { ok = sessionStorage.getItem('gd_age_ok') === '1'; } catch (e) {}
+  if (ok) { g.parentNode.removeChild(g); return; }
+  document.documentElement.style.overflow = 'hidden';
+  document.getElementById('age-enter').addEventListener('click', function () {
+    try { sessionStorage.setItem('gd_age_ok', '1'); } catch (e) {}
+    g.parentNode.removeChild(g); document.documentElement.style.overflow = '';
+    
+  });
+})();
+</script>
+
+<nav class="sticky top-0 z-40 glass-panel border-b border-gold-500/20 px-4 md:px-8 py-3" id="navbar">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <a href="#hero" class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-full border border-gold-500/60 flex items-center justify-center"><i data-lucide="crown" class="w-5 h-5 text-gold-400"></i></div>
+            <div>
+                <div class="font-royal text-base md:text-lg font-bold tracking-wider gold-gradient-text">GODDESS SHEILA</div>
+                <div class="text-[10px] text-gray-400 tracking-widest uppercase">@all4sheila</div>
+            </div>
+        </a>
+        <div class="hidden lg:flex items-center space-x-4 xl:space-x-6 text-xs xl:text-sm font-medium">
+            <a href="#about" class="text-gray-300 hover:text-gold-400 transition-colors">About</a>
+            <a href="#gallery" class="text-gray-300 hover:text-gold-400 transition-colors">Collection</a>
+            <a href="#drops" id="nav-drops" class="hidden text-gold-300 hover:text-gold-400 transition-colors">New Drops</a>
+            <a href="#cravings" id="nav-cravings" class="hidden text-gray-300 hover:text-gold-400 transition-colors">Cravings</a>
+            <a href="#fund" class="text-gray-300 hover:text-gold-400 transition-colors">Home Fund</a>
+            <a href="#tribute-walls" class="text-gray-300 hover:text-gold-400 transition-colors">Tribute Walls</a>
+            <a href="#socials" class="text-gray-300 hover:text-gold-400 transition-colors">Socials</a>
+            <a href="#comments" class="text-gray-300 hover:text-gold-400 transition-colors">Comments</a>
+        </div>
+        <div class="flex items-center space-x-2.5">
+                        <button id="login-btn" type="button" data-open-lounge class="relative px-2.5 py-2 rounded-lg border border-gold-500/30 text-gold-400 hover:bg-gold-500/10 flex items-center gap-1.5 text-xs font-royal uppercase tracking-wider" aria-label="Member login">
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <span data-lounge-label class="hidden sm:inline">Login</span>
+                <span id="lounge-badge" class="hidden absolute -top-1.5 -right-1.5 w-3.5 h-3.5 rounded-full bg-red-500 border-2 border-obsidian-950"></span>
+            </button>
+            <button id="cart-btn" type="button" onclick="App.openCart()" class="relative p-2 rounded-lg border border-gold-500/30 text-gold-400 hover:bg-gold-500/10" aria-label="Open cart">
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+                <span id="cart-count" class="hidden absolute -top-1.5 -right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-gold-500 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+            </button>
+            <a href="#tribute-walls" class="hidden sm:inline-block px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-gold-600 via-gold-500 to-gold-600 text-white font-semibold text-xs uppercase tracking-wider font-royal">Send Tribute</a>
+            <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 text-gray-300 hover:text-gold-400" aria-label="Menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+        </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden pt-4 pb-2 border-t border-gold-500/20 mt-3 space-y-1">
+        <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-md text-base text-gray-300 hover:bg-gold-500/10 hover:text-gold-400">About</a>
+        <a href="#gallery" class="mobile-nav-link block px-3 py-2 rounded-md text-base text-gray-300 hover:bg-gold-500/10 hover:text-gold-400">Collection</a>
+        <a href="#drops" id="mnav-drops" class="mobile-nav-link hidden px-3 py-2 rounded-md text-base text-gold-300 hover:bg-gold-500/10 hover:text-gold-400">New Drops</a>
+        <a href="#cravings" id="mnav-cravings" class="mobile-nav-link hidden px-3 py-2 rounded-md text-base text-gray-300 hover:bg-gold-500/10 hover:text-gold-400">Cravings</a>
+        <a href="#fund" class="mobile-nav-link block px-3 py-2 rounded-md text-base text-gray-300 hover:bg-gold-500/10 hover:text-gold-400">Home Fund</a>
+        <a href="#tribute-walls" class="mobile-nav-link block px-3 py-2 rounded-md text-base text-gray-300 hover:bg-gold-500/10 hover:text-gold-400">Tribute Walls</a>
+        <a href="#socials" class="mobile-nav-link block px-3 py-2 rounded-md text-base text-gray-300 hover:bg-gold-500/10 hover:text-gold-400">Socials</a>
+        <a href="#comments" class="mobile-nav-link block px-3 py-2 rounded-md text-base text-gray-300 hover:bg-gold-500/10 hover:text-gold-400">Comments</a>
+        <button type="button" data-open-lounge class="mobile-nav-link block w-full text-left px-3 py-2 rounded-md text-base text-gold-300 hover:bg-gold-500/10"><span data-lounge-label>Member Login</span></button>
+    </div>
+</nav>
+
+<section id="hero" class="relative overflow-hidden min-h-[100svh] flex items-center px-4">
+    <div class="hero-bgimg absolute inset-0 pointer-events-none" style="background-image:url('goddess-main.jpg')"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-obsidian-950/85 via-obsidian-950/50 to-obsidian-950 pointer-events-none"></div>
+    <div class="hero-glow absolute inset-0 pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto w-full grid lg:grid-cols-2 gap-10 lg:gap-16 items-center pt-16 pb-24">
+        <div class="order-2 lg:order-1 text-center lg:text-left space-y-6">
+            <div class="text-xs font-royal tracking-[0.3em] text-gold-400 uppercase">Official Tribute Shrine</div>
+            <h1 class="text-4xl sm:text-6xl xl:text-7xl font-black font-royal gold-gradient-text leading-tight">GODDESS SHEILA</h1>
+            <p class="text-lg sm:text-xl text-gray-100 font-light">No introduction needed. You already know Me.</p>
+            <p class="text-sm text-gold-300/90 font-royal tracking-widest uppercase">Worship. Spoil. Obey.</p>
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+                <a href="#tribute-walls" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-sm">Send Tribute</a>
+                <a href="#gallery" class="px-7 py-3.5 rounded-xl glass-panel text-gold-300 font-royal uppercase tracking-wider text-sm hover:text-white">See the Collection</a>
+                <button type="button" data-open-lounge class="px-7 py-3.5 rounded-xl border border-gold-500/50 text-gold-300 font-royal uppercase tracking-wider text-sm hover:bg-gold-500/10"><span data-lounge-label>Member Login</span></button>
+            </div>
+            <ul class="flex flex-wrap justify-center lg:justify-start gap-2 pt-2 text-[11px] text-gray-300">
+                <li class="hero-chip">YouPay straight to the Goddess</li>
+                <li class="hero-chip">Members-only chat with Sheila</li>
+                <li class="hero-chip">18+ only</li>
+            </ul>
+        </div>
+        <div class="order-1 lg:order-2 flex justify-center">
+            <figure class="hero-photo w-[78%] max-w-[360px] lg:max-w-[440px]">
+                <img src="goddess-main.jpg" alt="Goddess Sheila, official cover photo" width="1050" height="1400" fetchpriority="high" class="w-full h-full object-cover">
+                <figcaption class="hero-photo-cap font-royal">Goddess Sheila</figcaption>
+            </figure>
+        </div>
+    </div>
+    <a href="#command" class="absolute bottom-5 left-1/2 -translate-x-1/2 text-gold-400/80 text-[10px] font-royal tracking-[0.3em] uppercase hero-scroll" aria-label="Scroll down">Scroll</a>
+</section>
+
+<section id="command" class="px-4 py-10 max-w-3xl mx-auto">
+    <div class="glass-panel rounded-2xl border border-gold-500/40 p-6 sm:p-8 text-center space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Today&rsquo;s Command &bull; <span id="daily-date"></span></div>
+        <p id="daily-text" class="font-royal text-xl sm:text-2xl font-bold text-white leading-snug"></p>
+        <div class="text-[11px] text-gray-400">New command in <span id="daily-countdown" class="font-mono text-gold-300">--:--:--</span></div>
+        <a href="#tribute-walls" class="inline-block mt-1 px-6 py-3 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-sm">Obey &mdash; Send Tribute</a>
+    </div>
+</section>
+
+<section id="about" class="py-14 px-4 max-w-3xl mx-auto border-t border-gold-500/20">
+    <div class="glass-panel rounded-2xl p-6 sm:p-10 text-center space-y-4">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">About</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold font-royal gold-gradient-text">GODDESS SHEILA</h2>
+        <p class="text-lg text-gray-200 font-light">No introduction needed &mdash; you already know Me.</p>
+        <p class="text-sm text-gray-400">Inquiries: send a message to <a class="text-gold-300 underline" href="https://x.com/all4sheila" target="_blank" rel="noopener noreferrer">@all4sheila</a> on X.</p>
+    </div>
+</section>
+
+<section id="gallery" class="py-16 px-4 max-w-6xl mx-auto border-t border-gold-500/20">
+    <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Own a Piece of the Goddess</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">THE COLLECTION</h2>
+        <p class="text-gray-400 text-sm">Previews carry the <b class="text-gold-300">all4sheila</b> watermark. Buy the full-resolution, watermark-free download. Pay on YouPay from your cart, then send your receipt and order code. Your download unlocks in your Member Lounge once she confirms it.</p>
+    </div>
+    <div class="columns-2 lg:columns-3 gap-4 sm:gap-6">
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic01')" class="block w-full" aria-label="Open photo: Kneel closer: floral dress, sole up"><img data-img="pic01" src="sheila-01.jpg" alt="Kneel closer: floral dress, sole up (all4sheila preview)" width="679" height="900" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic01" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic01" onclick="App.like('pic01')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Kneel closer: floral dress, sole up&rdquo;</div>
+            <button type="button" data-add="pic01" data-label="Buy download" onclick="App.toggle('pic01')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic02')" class="block w-full" aria-label="Open photo: Pyjama morning, eyes only on you"><img data-img="pic02" src="sheila-02.jpg" alt="Pyjama morning, eyes only on you (all4sheila preview)" width="1100" height="927" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic02" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic02" onclick="App.like('pic02')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Pyjama morning, eyes only on you&rdquo;</div>
+            <button type="button" data-add="pic02" data-label="Buy download" onclick="App.toggle('pic02')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic03')" class="block w-full" aria-label="Open photo: Red lips, bare sole. Look, but earn it"><img data-img="pic03" src="sheila-03.jpg" alt="Red lips, bare sole. Look, but earn it (all4sheila preview)" width="1100" height="909" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic03" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic03" onclick="App.like('pic03')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Red lips, bare sole. Look, but earn it&rdquo;</div>
+            <button type="button" data-add="pic03" data-label="Buy download" onclick="App.toggle('pic03')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic04')" class="block w-full" aria-label="Open photo: Cherry tips, close enough to worship"><img data-img="pic04" src="sheila-04.jpg" alt="Cherry tips, close enough to worship (all4sheila preview)" width="680" height="511" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic04" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic04" onclick="App.like('pic04')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Cherry tips, close enough to worship&rdquo;</div>
+            <button type="button" data-add="pic04" data-label="Buy download" onclick="App.toggle('pic04')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic05')" class="block w-full" aria-label="Open photo: Soft touch, slow tease"><img data-img="pic05" src="sheila-05.jpg" alt="Soft touch, slow tease (all4sheila preview)" width="680" height="565" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic05" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic05" onclick="App.like('pic05')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Soft touch, slow tease&rdquo;</div>
+            <button type="button" data-add="pic05" data-label="Buy download" onclick="App.toggle('pic05')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic06')" class="block w-full" aria-label="Open photo: Leopard lounge: your view from the floor"><img data-img="pic06" src="sheila-06.jpg" alt="Leopard lounge: your view from the floor (all4sheila preview)" width="680" height="512" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic06" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic06" onclick="App.like('pic06')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Leopard lounge: your view from the floor&rdquo;</div>
+            <button type="button" data-add="pic06" data-label="Buy download" onclick="App.toggle('pic06')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic07')" class="block w-full" aria-label="Open photo: Midnight black, a look that costs you"><img data-img="pic07" src="sheila-07.jpg" alt="Midnight black, a look that costs you (all4sheila preview)" width="825" height="1100" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic07" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic07" onclick="App.like('pic07')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Midnight black, a look that costs you&rdquo;</div>
+            <button type="button" data-add="pic07" data-label="Buy download" onclick="App.toggle('pic07')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic08')" class="block w-full" aria-label="Open photo: Soft pink, a stolen glance"><img data-img="pic08" src="sheila-08.jpg" alt="Soft pink, a stolen glance (all4sheila preview)" width="680" height="614" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic08" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic08" onclick="App.like('pic08')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Soft pink, a stolen glance&rdquo;</div>
+            <button type="button" data-add="pic08" data-label="Buy download" onclick="App.toggle('pic08')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic09')" class="block w-full" aria-label="Open photo: Purple hour"><img data-img="pic09" src="sheila-09.jpg" alt="Purple hour (all4sheila preview)" width="677" height="680" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic09" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic09" onclick="App.like('pic09')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Purple hour&rdquo;</div>
+            <button type="button" data-add="pic09" data-label="Buy download" onclick="App.toggle('pic09')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic10')" class="block w-full" aria-label="Open photo: Striped knit, serious eyes"><img data-img="pic10" src="sheila-10.jpg" alt="Striped knit, serious eyes (all4sheila preview)" width="680" height="480" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic10" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic10" onclick="App.like('pic10')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Striped knit, serious eyes&rdquo;</div>
+            <button type="button" data-add="pic10" data-label="Buy download" onclick="App.toggle('pic10')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+        <div class="break-inside-avoid mb-4 sm:mb-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative bg-black">
+                <button type="button" onclick="App.openLightbox('pic11')" class="block w-full" aria-label="Open photo: Maid for your devotion"><img data-img="pic11" src="sheila-11.jpg" alt="Maid for your devotion (all4sheila preview)" width="490" height="680" loading="lazy" class="w-full h-auto block"></button>
+                <span data-price="pic11" class="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-black/70 border border-gold-500/50 text-gold-300 text-xs font-bold"></span>
+                <button type="button" data-like="pic11" onclick="App.like('pic11')" class="like-btn absolute top-2 right-2" aria-label="Like photo"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            </div>
+            <div class="px-3 pt-3 text-xs text-gray-200 italic min-h-[2.25rem]">&ldquo;Maid for your devotion&rdquo;</div>
+            <button type="button" data-add="pic11" data-label="Buy download" onclick="App.toggle('pic11')" class="m-3 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Buy download</button>
+        </div>
+    </div>
+</section>
+
+<section id="drops" class="hidden py-16 px-4 max-w-6xl mx-auto border-t border-gold-500/20">
+    <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Fresh From the Goddess</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">NEW DROPS</h2>
+        <p class="text-gray-400 text-sm">Posted by Goddess Sheila herself. Previews are blurred on purpose. Tap <b class="text-gold-300">Unlock</b>, pay on YouPay, and your drop opens in your Member Lounge as soon as she confirms the payment.</p>
+    </div>
+    <div id="drops-grid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"></div>
+</section>
+
+
+
+<section id="wishlist" class="hidden py-16 px-4 max-w-6xl mx-auto border-t border-gold-500/20">
+    <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Spoil the Goddess</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">WISHLIST</h2>
+        <p class="text-gray-400 text-sm">Gift an item, or chip in towards it. Every gift is paid on YouPay straight to Goddess Sheila. When an item is fully funded it is marked <b class="text-gold-300">Gifted</b>.</p>
+    </div>
+    <div id="wishlist-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    <p class="text-center text-[11px] text-gray-500 mt-6">Progress bars move when the Goddess confirms a payment.</p>
+</section>
+
+<section id="cravings" class="hidden py-16 px-4 max-w-6xl mx-auto border-t border-gold-500/20">
+    <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Craving Corner</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">CRAVINGS</h2>
+        <p class="text-gray-400 text-sm">Snacks and treats she is craving right now. Tap <b class="text-gold-300">Treat</b> to send the amount on YouPay straight to her, and she orders it herself. The link shows exactly what it is.</p>
+    </div>
+    <div id="cravings-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+</section>
+
+<section id="fund" class="py-16 px-4 max-w-3xl mx-auto border-t border-gold-500/20">
+    <div class="glass-panel rounded-2xl p-6 sm:p-10 text-center space-y-4 border border-gold-500/40">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-gold-600 to-gold-400 text-white flex items-center justify-center"><i data-lucide="home" class="w-7 h-7"></i></div>
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Help Build Her Future</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">FIRST HOME FUND</h2>
+        <p class="text-sm text-gray-300">Goddess Sheila is saving for her first home. Every contribution goes straight to her fund on YouPay.</p>
+        <div id="fund-progress" class="hidden space-y-1.5 text-left">
+            <div class="h-3 rounded-full bg-white/10 overflow-hidden"><div id="fund-bar" class="h-full bg-gradient-to-r from-gold-600 to-gold-400" style="width:0%"></div></div>
+            <div class="flex justify-between text-[11px] text-gray-400"><span id="fund-raised"></span><span id="fund-goal"></span></div>
+        </div>
+        <div class="flex flex-wrap justify-center gap-2" id="fund-presets"></div>
+        <div class="flex gap-2 max-w-sm mx-auto"><input id="fund-amount" type="number" min="1" inputmode="decimal" placeholder="Amount (optional)" class="flex-1 min-w-0 w-full bg-obsidian-900 border border-white/10 rounded-xl px-3 py-3 text-sm text-white outline-none focus:border-gold-500">
+            <button type="button" data-track="fund_pay_button" onclick="App.fundPay()" class="px-5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Contribute</button></div>
+        <a href="https://youpay.me/all4sheila/fund/first-home-fund" data-track="click_fund_page" target="_blank" rel="noopener noreferrer" class="inline-block text-xs text-gold-300 underline">Open the fund page on YouPay &#8599;</a>
+    </div>
+</section>
+<section id="tribute-walls" class="py-16 px-4 max-w-5xl mx-auto border-t border-gold-500/20">
+    <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Pay Homage</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">TRIBUTE WALLS</h2>
+        <p class="text-gray-400 text-sm">Lay your tribute at Her Grace&rsquo;s official walls.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="glass-panel p-6 rounded-2xl text-center space-y-4">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-gold-600 to-gold-400 text-white flex items-center justify-center"><i data-lucide="banknote" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">YouPay Direct Tribute</h3><p class="text-xs text-gold-400 mt-1">youpay.me/all4sheila</p></div>
+            <input id="tribute-amount" type="number" min="1" inputmode="decimal" placeholder="Amount (optional)" class="w-full bg-obsidian-900 border border-white/10 rounded-xl px-3 py-3 text-sm text-white outline-none focus:border-gold-500">
+            <button type="button" data-track="tribute_pay_button" onclick="App.tributePay()" class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-[11px]">Tribute on YouPay</button>
+            <p class="text-[11px] text-gray-500">Opens YouPay with your tribute code. Send the amount there.</p>
+        </div>
+        <a href="https://throne.com/all4sheila" data-track="click_throne" target="_blank" rel="noopener noreferrer" class="glass-panel p-6 rounded-2xl text-center space-y-3 hover:scale-[1.02] transition-transform block">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-gold-700 to-gold-500 text-white flex items-center justify-center"><i data-lucide="gift" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">Throne</h3><p class="text-xs text-gold-400 mt-1">all4sheila</p></div>
+            <p class="text-xs text-gray-400">Gifts &amp; wishlist</p>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-[11px] font-royal font-bold uppercase">Gift Her</span>
+        </a>
+        <a href="https://www.sextpanther.com/all4sheila" data-track="click_sextpanther" target="_blank" rel="noopener noreferrer" class="glass-panel p-6 rounded-2xl text-center space-y-3 hover:scale-[1.02] transition-transform block">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-gold-600 to-gold-400 text-white flex items-center justify-center"><i data-lucide="phone-call" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">SextPanther</h3><p class="text-xs text-gold-400 mt-1">all4sheila</p></div>
+            <p class="text-xs text-gray-400">Chat, calls &amp; custom content</p>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-[11px] font-royal font-bold uppercase">Book Her</span>
+        </a>
+        <a href="https://youpay.me/all4sheila/fund/first-home-fund" data-track="click_fund_tile" target="_blank" rel="noopener noreferrer" class="glass-panel p-6 rounded-2xl text-center space-y-3 hover:scale-[1.02] transition-transform block">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-gold-600 to-gold-400 text-white flex items-center justify-center"><i data-lucide="home" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">First Home Fund</h3><p class="text-xs text-gold-400 mt-1">YouPay fund</p></div>
+            <p class="text-xs text-gray-400">Help Her first home</p>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-[11px] font-royal font-bold uppercase">Contribute</span>
+        </a>
+    </div>
+</section>
+
+<section id="socials" class="py-16 px-4 max-w-5xl mx-auto border-t border-gold-500/20">
+    <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Connect &amp; Inquire</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">SOCIALS</h2>
+        <p class="text-gray-400 text-sm">Follow Goddess Sheila everywhere. Inquiries go through X or Instagram.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <a href="https://x.com/all4sheila?s=11" data-track="click_x" target="_blank" rel="noopener noreferrer" class="glass-panel p-6 rounded-2xl text-center space-y-3 hover:scale-[1.02] transition-transform block">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-black border border-white/20 text-white flex items-center justify-center"><i data-lucide="twitter" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">X (Twitter)</h3><p class="text-xs text-gold-400 mt-1">@all4sheila</p></div>
+            
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-[11px] font-royal font-bold uppercase">Follow &amp; Message</span>
+        </a>
+        <a href="https://www.instagram.com/all4sheila?igsh=MW90aW9qMGN2Y2E5cw%3D%3D&utm_source=qr" data-track="click_instagram" target="_blank" rel="noopener noreferrer" class="glass-panel p-6 rounded-2xl text-center space-y-3 hover:scale-[1.02] transition-transform block">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-gold-700 to-gold-400 text-white flex items-center justify-center"><i data-lucide="instagram" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">Instagram</h3><p class="text-xs text-gold-400 mt-1">@all4sheila</p></div>
+            
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-[11px] font-royal font-bold uppercase">Follow</span>
+        </a>
+        <a href="https://www.tiktok.com/@all4sheila?_r=1&_t=ZN-910dL2cTRRf" data-track="click_tiktok" target="_blank" rel="noopener noreferrer" class="glass-panel p-6 rounded-2xl text-center space-y-3 hover:scale-[1.02] transition-transform block">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-black border border-white/20 text-white flex items-center justify-center"><i data-lucide="music-2" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">TikTok</h3><p class="text-xs text-gold-400 mt-1">@all4sheila</p></div>
+            
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-[11px] font-royal font-bold uppercase">Follow</span>
+        </a>
+        <a href="https://www.tiktok.com/@spoilsheila?_r=1&_t=ZN-9BRMb4VCb0V" data-track="click_tiktok_live" target="_blank" rel="noopener noreferrer" class="glass-panel p-6 rounded-2xl text-center space-y-3 hover:scale-[1.02] transition-transform block">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-gold-600 to-gold-400 text-white flex items-center justify-center"><i data-lucide="radio" class="w-7 h-7"></i></div>
+            <div><h3 class="font-royal text-lg font-bold text-white">TikTok LIVE</h3><p class="text-xs text-gold-400 mt-1">@spoilsheila</p></div>
+            <p class="text-xs text-gray-400">Her live-stream account</p>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-[11px] font-royal font-bold uppercase">Watch Live</span>
+        </a>
+    </div>
+</section>
+
+<section id="comments" class="py-16 px-4 max-w-3xl mx-auto border-t border-gold-500/20">
+    <div class="text-center mb-8 space-y-3">
+        <div class="text-xs font-royal tracking-widest text-gold-400 uppercase">Join the Conversation</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-royal gold-gradient-text">LIVE COMMENTS</h2>
+        <div id="live-status" class="text-[11px] text-gray-500"></div>
+        <div class="flex items-center justify-center gap-3 pt-1">
+            <button type="button" data-like="page" onclick="App.like('page')" class="like-btn" aria-label="Like this page">
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+            <button type="button" onclick="App.share()" class="like-btn" aria-label="Share this page">
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>
+        </div>
+    </div>
+    <form id="comment-form" class="glass-panel rounded-2xl p-5 space-y-3" autocomplete="off">
+        <input name="cname" maxlength="24" placeholder="Your name (optional)" class="w-full bg-obsidian-900 border border-white/10 rounded-xl px-3 py-2.5 text-sm text-white outline-none focus:border-gold-400">
+        <textarea name="ctext" maxlength="280" rows="3" required placeholder="Leave a comment…" class="w-full bg-obsidian-900 border border-white/10 rounded-xl px-3 py-2.5 text-sm text-white outline-none focus:border-gold-400 resize-none"></textarea>
+        <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
+        <div class="flex items-center justify-between">
+            <span id="comment-count" class="text-[11px] text-gray-500">0 / 280</span>
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-xs">Post Comment</button>
+        </div>
+    </form>
+    <div id="comments-list" class="mt-6 space-y-3"></div>
+</section>
+
+<footer class="border-t border-gold-500/20 py-10 pb-24 lg:pb-10 px-4 text-center space-y-2">
+    <div class="font-royal text-lg font-bold gold-gradient-text">GODDESS SHEILA</div>
+    <p class="text-xs text-gray-400">Inquiries: <a class="text-gold-300 underline" href="https://x.com/all4sheila" target="_blank" rel="noopener noreferrer">@all4sheila</a></p>
+    <p class="text-[10px] text-gray-500">18+ only &bull; Adult content &bull; All tributes are voluntary gifts.</p>
+</footer>
+
+<!-- Cart drawer -->
+<div id="cart-overlay" class="fixed inset-0 z-[60] bg-black/70 hidden" onclick="App.closeCart()"></div>
+<aside id="cart-drawer" class="fixed top-0 right-0 z-[61] h-full w-full max-w-sm bg-obsidian-950 border-l border-gold-500/30 translate-x-full transition-transform duration-300 flex flex-col" aria-label="Shopping cart">
+    <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
+        <h3 class="font-royal text-lg font-bold gold-gradient-text">YOUR CART</h3>
+        <button type="button" onclick="App.closeCart()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-gold-500 hover:text-white text-white" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="flex-1 overflow-y-auto p-4 space-y-3">
+        <div id="cart-items" class="space-y-3"></div>
+        <div id="pay-panel" class="hidden glass-panel rounded-xl p-4 space-y-3 text-xs text-gray-300">
+            <div class="text-gold-300 font-royal text-sm">Pay on YouPay</div>
+            <div class="flex justify-between"><span>Order code</span><b id="pay-code" class="text-white font-mono"></b></div>
+            <div class="flex justify-between"><span>Amount</span><b id="pay-amount" class="text-white"></b></div>
+            <a id="pay-open" data-track="pay_open_clicked" href="https://youpay.me/all4sheila" target="_blank" rel="noopener noreferrer" class="block text-center py-3 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-xs">Open YouPay &#8599;</a>
+            <div class="grid grid-cols-2 gap-2">
+                <button id="pay-copy-amt" type="button" class="py-2.5 rounded-lg border border-gold-500/40 text-gold-300">Copy amount</button>
+                <button id="pay-copy-msg" type="button" class="py-2.5 rounded-lg border border-gold-500/40 text-gold-300">Copy order message</button>
+            </div>
+            <ol class="list-decimal pl-4 space-y-1 text-gray-400">
+                <li>On YouPay send exactly this amount and put the order code in your message.</li>
+                <li>Take a screenshot of the receipt.</li>
+                <li>Send the receipt + order code to <a id="pay-dm" data-track="click_dm_after_pay" href="https://x.com/all4sheila" target="_blank" rel="noopener noreferrer" class="text-gold-300 underline">@all4sheila</a> or in your Member Lounge chat. Your downloads unlock in the lounge once she confirms.</li>
+            </ol>
+        </div>
+    </div>
+    <div class="p-5 border-t border-white/10 space-y-3">
+        <div class="flex items-center justify-between text-sm"><span class="text-gray-400">Total</span><span id="cart-subtotal" class="font-bold text-gold-300">£0</span></div>
+        <button id="checkout-btn" type="button" onclick="App.checkout()" class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-sm">Pay on YouPay</button>
+        <p class="text-[10px] text-gray-500 text-center">Payments are made on YouPay, directly to Goddess Sheila. No card or bank details are entered on this site.</p>
+    </div>
+</aside>
+
+<!-- Lightbox -->
+<div id="lightbox" class="fixed inset-0 z-[70] bg-black/90 hidden items-center justify-center p-4">
+    <div class="relative max-w-md w-full space-y-3">
+        <button type="button" onclick="App.closeLightbox()" class="absolute -top-2 -right-2 z-10 w-9 h-9 rounded-full bg-white/15 hover:bg-gold-500 hover:text-white text-white" aria-label="Close">&times;</button>
+        <img id="lb-img" alt="" class="w-full max-h-[70vh] object-contain rounded-xl">
+        <div class="flex items-center justify-between gap-3">
+            <div id="lb-title" class="font-royal text-gold-300 text-sm"></div>
+            <button id="lb-like" type="button" data-like="" onclick="App.like(this.getAttribute('data-like'))" class="like-btn" aria-label="Like"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="n">0</span></button>
+        </div>
+        <button id="lb-add" type="button" data-add="" onclick="App.toggle(this.getAttribute('data-add'))" class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-xs">Add copy to cart</button>
+    </div>
+</div>
+
+<!-- YouPay payment modal (tributes, fund, live tips) -->
+<div id="pay-modal" class="fixed inset-0 z-[65] bg-black/85 hidden items-center justify-center p-4" onclick="if(event.target===this)App.closePay()">
+    <div class="glass-panel rounded-2xl p-6 w-full max-w-sm space-y-4 max-h-[92vh] overflow-y-auto">
+        <div class="flex items-center justify-between"><h3 class="font-royal text-lg font-bold gold-gradient-text">PAY ON YOUPAY</h3>
+            <button type="button" onclick="App.closePay()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-gold-500 text-white" aria-label="Close">&times;</button></div>
+        <div class="text-sm text-gray-300 space-y-1">
+            <div class="flex justify-between gap-3"><span>For</span><b id="pm-title" class="text-white text-right"></b></div>
+            <div class="flex justify-between"><span>Amount</span><b id="pm-amount" class="text-white"></b></div>
+            <div class="flex justify-between"><span>Your code</span><b id="pm-code" class="text-white font-mono"></b></div>
+        </div>
+        <a id="pm-open" data-track="youpay_open_clicked" href="https://youpay.me/all4sheila" target="_blank" rel="noopener noreferrer" class="block text-center py-3 rounded-xl bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold font-royal uppercase tracking-wider text-xs">Open YouPay &#8599;</a>
+        <button id="pm-copy" type="button" class="w-full py-2.5 rounded-lg border border-gold-500/40 text-gold-300 text-xs">Copy amount &amp; code</button>
+        <p class="text-[11px] text-gray-400">On YouPay send the amount and put your code in the message. Afterwards send a screenshot to <a id="pm-dm" href="https://x.com/all4sheila" target="_blank" rel="noopener noreferrer" class="text-gold-300 underline">@all4sheila</a> or in your lounge chat. Tributes show on the Top Devotees board once she confirms.</p>
+    </div>
+</div>
+
+<!-- Share modal -->
+<div id="share-modal" class="fixed inset-0 z-[60] bg-black/80 hidden items-center justify-center p-4" onclick="if(event.target===this)App.closeShare()">
+    <div class="glass-panel rounded-2xl p-6 w-full max-w-sm space-y-4">
+        <div class="flex items-center justify-between"><h3 class="font-royal text-lg font-bold gold-gradient-text">SHARE</h3>
+            <button type="button" onclick="App.closeShare()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-gold-500 hover:text-white text-white" aria-label="Close">&times;</button></div>
+        <div class="grid grid-cols-2 gap-3 text-xs font-royal uppercase tracking-wider">
+            <button type="button" onclick="App.copyLink()" class="py-3 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/10">Copy link</button>
+            <a id="share-x" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 text-center">X</a>
+            <a id="share-wa" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 text-center">WhatsApp</a>
+            <a id="share-tg" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 text-center">Telegram</a>
+        </div>
+    </div>
+</div>
+
+<button type="button" onclick="App.share()" class="fixed bottom-20 lg:bottom-6 left-4 lg:left-6 z-40 w-12 h-12 rounded-full bg-gradient-to-tr from-gold-600 to-gold-400 text-white shadow-lg flex items-center justify-center" aria-label="Share this page">
+    <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+</button>
+<nav id="mobile-bar" class="lg:hidden fixed bottom-0 inset-x-0 z-[45] glass-panel border-t border-gold-500/30 grid grid-cols-3 text-[10px] font-royal uppercase tracking-wider text-gold-300" aria-label="Quick actions">
+    <a href="#tribute-walls" class="py-3 text-center hover:bg-gold-500/10">Tribute</a>
+    <a href="#gallery" class="py-3 text-center hover:bg-gold-500/10 border-x border-gold-500/20">Collection</a>
+    <button type="button" data-open-lounge class="py-3 hover:bg-gold-500/10"><span data-lounge-label>Chat</span></button>
+</nav>
+<div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[90] space-y-2 pointer-events-none"></div>
+
+<script src="config.js"></script>
+<script>
+/* ===== Defaults (normally edited in config.js) ===== */
+const SITE_DEFAULTS = {
+  "firebase": null,
+  "requireLogin": false,
+  "memberDomain": "sheila.example.com",
+  "accounts": {
+    "superAdmin": "superadmin",
+    "goddess": "sheila"
+  },
+  "currency": "£",
+  "dm": "https://x.com/all4sheila",
+  "links": {
+    "youpay": "https://youpay.me/all4sheila",
+    "fund": "https://youpay.me/all4sheila/fund/first-home-fund",
+    "throne": "https://throne.com/all4sheila",
+    "sextpanther": "https://www.sextpanther.com/all4sheila",
+    "x": "https://x.com/all4sheila?s=11",
+    "instagram": "https://www.instagram.com/all4sheila?igsh=MW90aW9qMGN2Y2E5cw%3D%3D&utm_source=qr",
+    "tiktok": "https://www.tiktok.com/@all4sheila?_r=1&_t=ZN-910dL2cTRRf",
+    "tiktokLive": "https://www.tiktok.com/@spoilsheila?_r=1&_t=ZN-9BRMb4VCb0V"
+  },
+  "fund": {
+    "goal": 0,
+    "raised": 0,
+    "presets": [
+      10,
+      25,
+      50
+    ]
+  },
+  "products": {
+    "pic01": {
+      "name": "Kneel closer: floral dress, sole up",
+      "price": 12,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic02": {
+      "name": "Pyjama morning, eyes only on you",
+      "price": 15,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic03": {
+      "name": "Red lips, bare sole. Look, but earn it",
+      "price": 15,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic04": {
+      "name": "Cherry tips, close enough to worship",
+      "price": 10,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic05": {
+      "name": "Soft touch, slow tease",
+      "price": 10,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic06": {
+      "name": "Leopard lounge: your view from the floor",
+      "price": 12,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic07": {
+      "name": "Midnight black, a look that costs you",
+      "price": 20,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic08": {
+      "name": "Soft pink, a stolen glance",
+      "price": 12,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic09": {
+      "name": "Purple hour",
+      "price": 12,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic10": {
+      "name": "Striped knit, serious eyes",
+      "price": 8,
+      "suffix": " — full-resolution, no watermark"
+    },
+    "pic11": {
+      "name": "Maid for your devotion",
+      "price": 10,
+      "suffix": " — full-resolution, no watermark"
+    }
+  },
+  "dailyCommands": [
+    "Kneel first. Spend second. Speak last.",
+    "Your wallet has one job today: pleasing Me.",
+    "Check the tribute walls. Then check your balance. Then fix the difference.",
+    "Good boys send before they’re asked.",
+    "Silence is obedience. Payment is devotion.",
+    "Today you will be generous. Don’t make Me say it twice.",
+    "Clear your schedule. Clear your cart. Clear your debt to Me.",
+    "Prove your loyalty before lunch.",
+    "Less thinking. More sending.",
+    "Be grateful. Be quick. Be Mine.",
+    "A kneeling man never checks his balance.",
+    "Today’s lesson: affection is earned in tribute.",
+    "Make Me smile and I may notice you.",
+    "Wallet open. Mind closed. Eyes down."
+  ],
+  "pinnedCommand": "",
+  "analytics": {
+    "goatcounter": "",
+    "umami": {
+      "src": "",
+      "websiteId": ""
+    }
+  }
+};
+const SITE_CONFIG = Object.assign({}, SITE_DEFAULTS, window.SITE_OVERRIDES || {});
+// products from an older config.js never hide newer default products
+SITE_CONFIG.products = Object.assign({}, SITE_DEFAULTS.products, (window.SITE_OVERRIDES || {}).products || {});
+
+(function () {
+  const CFG = SITE_CONFIG, P = CFG.products;
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const mem = {};
+  const store = {
+    get(k, d) { if (k in mem) return mem[k]; try { const v = localStorage.getItem('gd_' + k); if (v !== null) { mem[k] = JSON.parse(v); return mem[k]; } } catch (e) {} return d; },
+    set(k, v) { mem[k] = v; try { localStorage.setItem('gd_' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+  const money = (n) => CFG.currency + Number(n).toLocaleString('en-GB', { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  function toast(msg) {
+    const c = $('#toast-container'); const t = document.createElement('div');
+    t.className = 'px-4 py-3 rounded-xl border border-gold-500 bg-obsidian-900 text-gold-300 text-xs font-royal shadow-xl';
+    t.textContent = msg; c.appendChild(t); setTimeout(() => { t.style.opacity = '0'; t.style.transition = 'opacity .3s'; setTimeout(() => t.remove(), 350); }, 2400);
+  }
+  async function copy(text, okMsg) {
+    try { await navigator.clipboard.writeText(text); }
+    catch (e) { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (x) {} ta.remove(); }
+    toast(okMsg || 'Copied!');
+  }
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+
+  /* ---------- Analytics (optional) + private intent log ---------- */
+  const Track = { q: [], on: false };
+  function flushTrack() {
+    while (Track.q.length) {
+      const e = Track.q[0], n = e[0], p = e[1];
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'event/' + n, title: n + (p.id ? ' ' + p.id : ''), event: true });
+      else if (window.umami && window.umami.track) window.umami.track(n, p);
+      else return;
+      Track.q.shift();
+    }
+  }
+  function track(name, props) { if (!Track.on) return; Track.q.push([name, props || {}]); flushTrack(); }
+  function initAnalytics() {
+    const a = CFG.analytics || {};
+    const add = (src, attrs) => { const s = document.createElement('script'); s.async = true; s.src = src; Object.keys(attrs).forEach((k) => s.setAttribute(k, attrs[k])); s.onload = flushTrack; document.head.appendChild(s); };
+    if (a.goatcounter) { Track.on = true; add('https://gc.zgo.at/count.js', { 'data-goatcounter': 'https://' + a.goatcounter + '.goatcounter.com/count' }); }
+    else if (a.umami && a.umami.websiteId) { Track.on = true; add(a.umami.src || 'https://cloud.umami.is/script.js', { 'data-website-id': a.umami.websiteId }); }
+    document.addEventListener('click', (e) => { const t = e.target.closest && e.target.closest('[data-track]'); if (t) track(t.getAttribute('data-track')); });
+    const g = $('#age-enter'); if (g) g.addEventListener('click', () => track('age_gate_enter'));
+  }
+  // Private log of checkout / tribute CLICKS (intents, not confirmed payments). Needs the Firebase backend.
+  function logIntent(d) {
+    if (!Live.ready) return;
+    try { const who = (window.GDMembers && GDMembers.who && GDMembers.who()) || {}; Live.db.collection('intents').add(Object.assign({}, d, who, { ts: firebase.firestore.FieldValue.serverTimestamp() })).catch(() => {}); } catch (e) {}
+  }
+
+  /* ---------- YouPay (every payment is made on her YouPay page) ---------- */
+  const payUrl = (k) => ((CFG.links || {})[k || 'youpay']) || 'https://youpay.me/all4sheila';
+  function payModal(o) {
+    const amt = Number(o.amount) > 0 ? money(o.amount) : 'Any amount you choose';
+    $('#pm-title').textContent = o.title || 'Tribute'; $('#pm-amount').textContent = amt; $('#pm-code').textContent = o.code;
+    $('#pm-open').href = o.url || payUrl(); $('#pm-dm').href = CFG.dm;
+    $('#pm-copy').onclick = () => copy((Number(o.amount) > 0 ? money(o.amount) + ' ' : '') + 'code ' + o.code, 'Copied!');
+    const m = $('#pay-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+  }
+  const closePay = () => { const m = $('#pay-modal'); m.classList.add('hidden'); m.classList.remove('flex'); };
+
+  /* ---------- Optional live backend (Firebase Firestore) ---------- */
+  const Live = { db: null, ready: false };
+  const loadScript = (src) => new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+  async function initLive() {
+    if (!CFG.firebase) return;
+    try {
+      await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');
+      await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js');
+      await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js');
+      firebase.initializeApp(CFG.firebase); Live.db = firebase.firestore(); Live.auth = firebase.auth(); Live.ready = true;
+    } catch (e) { console.warn('Live backend unavailable, demo mode.', e); }
+  }
+
+  /* ---------- Likes ---------- */
+  const counts = {}; let lbId = null;
+  function renderLike(id, n) {
+    counts[id] = n; const on = !!store.get('liked', {})[id];
+    $$('[data-like="' + id + '"]').forEach((b) => { const el = $('.n', b); if (el) el.textContent = n; b.classList.toggle('is-liked', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  }
+  function like(id) {
+    const liked = store.get('liked', {}); const on = !liked[id]; liked[id] = on; store.set('liked', liked); const d = on ? 1 : -1; if (on) track('like', { id });
+    if (Live.ready) { Live.db.collection('likes').doc(id).set({ count: firebase.firestore.FieldValue.increment(d) }, { merge: true }).catch(() => {}); renderLike(id, Math.max(0, (counts[id] || 0) + d)); }
+    else { const c = store.get('likeCounts', {}); c[id] = Math.max(0, (c[id] || 0) + d); store.set('likeCounts', c); renderLike(id, c[id]); }
+  }
+  function startLikes() {
+    if (Live.ready) Live.db.collection('likes').onSnapshot((s) => s.forEach((d) => renderLike(d.id, Math.max(0, d.data().count || 0))));
+    else { const c = store.get('likeCounts', {}); Object.keys(c).forEach((k) => (counts[k] = c[k])); }
+    $$('[data-like]').forEach((b) => { const id = b.getAttribute('data-like'); renderLike(id, counts[id] || 0); });
+  }
+
+  /* ---------- Comments ---------- */
+  const ago = (ms) => { const s = Math.max(1, Math.floor((Date.now() - ms) / 1000)); if (s < 60) return 'just now'; if (s < 3600) return Math.floor(s / 60) + ' min ago'; if (s < 86400) return Math.floor(s / 3600) + ' h ago'; return Math.floor(s / 86400) + ' d ago'; };
+  function renderComments(items) {
+    const list = $('#comments-list'); list.innerHTML = '';
+    if (!items.length) { const e = document.createElement('p'); e.className = 'text-center text-sm text-gray-500'; e.textContent = 'No comments yet — be the first.'; list.appendChild(e); return; }
+    items.forEach((c) => {
+      const card = document.createElement('div'); card.className = 'glass-panel rounded-xl p-4';
+      const top = document.createElement('div'); top.className = 'flex items-center justify-between text-xs mb-1';
+      const n = document.createElement('span'); n.className = 'font-royal font-bold text-gold-300'; n.textContent = c.name || 'Anonymous';
+      const t = document.createElement('span'); t.className = 'text-gray-500'; t.textContent = ago(c.ts);
+      const p = document.createElement('p'); p.className = 'text-sm text-gray-200 break-words'; p.textContent = c.text;
+      top.append(n, t); card.append(top, p); list.appendChild(card);
+    });
+  }
+  function startComments() {
+    const st = $('#live-status');
+    if (Live.ready) {
+      st.textContent = '● Live'; st.className = 'text-[11px] text-green-400';
+      Live.db.collection('comments').orderBy('ts', 'desc').limit(50).onSnapshot((s) => renderComments(s.docs.map((d) => { const x = d.data(); return { name: x.name, text: x.text, ts: x.ts ? x.ts.toMillis() : Date.now() }; })));
+    } else { st.textContent = 'Demo mode — comments are saved on this device only until the live backend is connected.'; renderComments(store.get('comments', [])); }
+    const f = $('#comment-form'), counter = $('#comment-count');
+    f.ctext.addEventListener('input', () => { counter.textContent = f.ctext.value.length + ' / 280'; });
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault(); if (f.website.value) return;
+      const name = f.cname.value.trim().slice(0, 24) || 'Anonymous', text = f.ctext.value.trim().slice(0, 280); if (!text) return;
+      if (/(https?:|www\.|\.(com|net|org|io|ru|xyz|ly|me)\b)/i.test(text)) return toast('Links are not allowed in comments.');
+      if (Date.now() - store.get('lastComment', 0) < 30000) return toast('Please wait a few seconds before posting again.');
+      store.set('lastComment', Date.now());
+      if (Live.ready) { try { await Live.db.collection('comments').add({ name, text, ts: firebase.firestore.FieldValue.serverTimestamp() }); } catch (er) { return toast('Could not post your comment right now.'); } }
+      else { const a = store.get('comments', []); a.unshift({ name, text, ts: Date.now() }); store.set('comments', a.slice(0, 50)); renderComments(a); }
+      f.ctext.value = ''; counter.textContent = '0 / 280'; toast('Comment posted!'); track('comment_posted');
+    });
+  }
+
+  /* ---------- Share ---------- */
+  const shareUrl = () => location.href.split('#')[0], shareText = 'Goddess Sheila — official tribute shrine';
+  async function share() {
+    track('share_click');
+    if (navigator.share) { try { await navigator.share({ title: document.title, text: shareText, url: shareUrl() }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    const u = encodeURIComponent(shareUrl()), t = encodeURIComponent(shareText);
+    $('#share-x').href = 'https://twitter.com/intent/tweet?text=' + t + '&url=' + u; $('#share-wa').href = 'https://wa.me/?text=' + t + '%20' + u; $('#share-tg').href = 'https://t.me/share/url?url=' + u + '&text=' + t;
+    const m = $('#share-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+  }
+  const closeShare = () => { const m = $('#share-modal'); m.classList.add('hidden'); m.classList.remove('flex'); };
+  const copyLink = () => { copy(shareUrl(), 'Link copied!'); closeShare(); };
+
+  /* ---------- Cart (photo copies) ---------- */
+  let cart = store.get('cart', {});
+  const cartIds = () => Object.keys(cart).filter((k) => cart[k] && P[k]);
+  function syncButtons() {
+    $$('[data-add]').forEach((b) => { const id = b.getAttribute('data-add'), inCart = !!cart[id]; b.textContent = inCart ? 'In cart ✓ (tap to remove)' : (b.getAttribute('data-label') || 'Add copy to cart'); b.classList.toggle('opacity-70', inCart); });
+    $$('[data-price]').forEach((el) => { const p = P[el.getAttribute('data-price')]; if (p) el.textContent = money(p.price); });
+  }
+  function renderCart() {
+    const box = $('#cart-items'); box.innerHTML = ''; let total = 0; const ids = cartIds();
+    if (!ids.length) { const p = document.createElement('p'); p.className = 'text-center text-sm text-gray-500 pt-10'; p.textContent = 'Your cart is empty.'; box.appendChild(p); }
+    ids.forEach((id) => {
+      total += P[id].price;
+      const row = document.createElement('div'); row.className = 'glass-panel rounded-xl p-3 flex items-center gap-3';
+      const im = document.createElement('img'); im.src = document.querySelector('[data-img="' + id + '"]').src; im.className = 'w-12 h-14 object-cover rounded-lg'; im.alt = '';
+      const info = document.createElement('div'); info.className = 'flex-1 min-w-0';
+      const n = document.createElement('div'); n.className = 'text-sm font-semibold text-white truncate'; n.textContent = P[id].name + (P[id].suffix || ' — full-resolution copy');
+      const pr = document.createElement('div'); pr.className = 'text-xs text-gold-300'; pr.textContent = money(P[id].price);
+      info.append(n, pr);
+      const rm = document.createElement('button'); rm.type = 'button'; rm.textContent = '×'; rm.className = 'w-8 h-8 rounded-lg bg-white/10 hover:bg-gold-500 hover:text-white text-white'; rm.setAttribute('aria-label', 'Remove'); rm.onclick = () => toggle(id);
+      row.append(im, info, rm); box.appendChild(row);
+    });
+    $('#cart-subtotal').textContent = money(total);
+    const badge = $('#cart-count'); badge.textContent = ids.length; badge.classList.toggle('hidden', !ids.length);
+    const b = $('#checkout-btn'); b.disabled = !ids.length; b.classList.toggle('opacity-50', !ids.length);
+    if (!ids.length) $('#pay-panel').classList.add('hidden');
+    syncButtons();
+  }
+  function toggle(id) { if (!P[id]) return; if (cart[id]) { delete cart[id]; track('remove_from_cart', { id }); } else { cart[id] = 1; track('add_to_cart', { id }); } store.set('cart', cart); $('#pay-panel').classList.add('hidden'); renderCart(); if (cart[id]) { openCart(); toast('Added: ' + P[id].name); } }
+  const openCart = () => { $('#cart-overlay').classList.remove('hidden'); $('#cart-drawer').classList.add('open'); };
+  const closeCart = () => { $('#cart-overlay').classList.add('hidden'); $('#cart-drawer').classList.remove('open'); };
+  function checkout() {
+    const ids = cartIds(); if (!ids.length) return;
+    if (window.GDMembers && !GDMembers.checkoutGuard(ids)) return;
+    const total = ids.reduce((s, id) => s + P[id].price, 0);
+    const code = 'SHE-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+    const names = ids.map((id) => P[id].name).join(', ');
+    const msg = 'Order ' + code + ' \u2014 ' + names + ' \u2014 ' + money(total) + ' paid on YouPay. Receipt attached.';
+    $('#pay-code').textContent = code; $('#pay-amount').textContent = money(total);
+    $('#pay-open').href = payUrl(); $('#pay-copy-msg').onclick = () => copy(msg, 'Order message copied!');
+    $('#pay-copy-amt').onclick = () => copy(String(total), 'Amount copied!');
+    $('#pay-dm').href = CFG.dm;
+    track('checkout_started', { id: code, total }); logIntent({ type: 'order', code, items: ids, total }); if (window.GDMembers) GDMembers.afterCheckout(code, ids);
+    $('#pay-panel').classList.remove('hidden'); $('#pay-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  /* ---------- Tribute + fund (YouPay) ---------- */
+  function tributePay() {
+    const v = parseFloat($('#tribute-amount').value), amt = v > 0 ? v : 0;
+    const code = 'TRB-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+    track('tribute_pay_clicked', { id: code, total: amt }); logIntent({ type: 'tribute', code, total: amt });
+    payModal({ title: 'Tribute to Goddess Sheila', amount: amt, code });
+  }
+  function fundPay(preset) {
+    const v = preset > 0 ? preset : parseFloat($('#fund-amount').value), amt = v > 0 ? v : 0;
+    const code = 'FND-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+    track('fund_pay_clicked', { id: code, total: amt }); logIntent({ type: 'tribute', code, total: amt });
+    payModal({ title: 'First Home Fund', amount: amt, code, url: payUrl('fund') });
+  }
+  function renderFund() {
+    const f = CFG.fund || {}, goal = Number(f.goal) || 0, raised = Math.max(0, Number(f.raised) || 0), box = $('#fund-presets');
+    if (box) { box.innerHTML = ''; (f.presets || []).forEach((n) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'px-4 py-2 rounded-full border border-gold-500/40 text-gold-300 text-xs hover:bg-gold-500/10'; b.textContent = money(n); b.onclick = () => fundPay(n); box.appendChild(b); }); }
+    const pr = $('#fund-progress'); if (!pr) return; pr.classList.toggle('hidden', !(goal > 0));
+    if (goal > 0) { $('#fund-bar').style.width = Math.min(100, Math.round(raised / goal * 100)) + '%'; $('#fund-raised').textContent = money(raised) + ' raised'; $('#fund-goal').textContent = 'Goal ' + money(goal); }
+  }
+
+  /* ---------- Wishlist (Throne-style gifts paid on YouPay) ---------- */
+  const wlRaised = {};                       // live overrides from Firestore (collection "wishlist", field "raised")
+  const liveWish = (k) => (window.GDWishes ? GDWishes.items(k) : []);
+  const wishItems = () => { const live = liveWish('wish'); return (CFG.wishlist || []).filter((i) => i && i.id && i.name && i.price > 0 && !(live.length && i.sample)).concat(live.filter((i) => i.price > 0)); };
+  const giftables = () => wishItems().concat(liveWish('craving').filter((i) => i.price > 0));
+  const wlRaisedOf = (it) => Math.max(0, Number(wlRaised[it.id] !== undefined ? wlRaised[it.id] : it.raised) || 0);
+  const safeImg = (u) => (typeof u === 'string' && /^(https:\/\/|data:image\/(jpeg|png|webp);base64,|[\w\-\/.]+\.(jpe?g|png|webp|gif)$)/i.test(u)) ? u : '';
+  function renderWishlist() {
+    const sec = $('#wishlist'), grid = $('#wishlist-grid'); const items = wishItems();
+    sec.classList.toggle('hidden', !items.length); grid.innerHTML = ''; if (!items.length) return;
+    items.forEach((it) => {
+      const raised = wlRaisedOf(it), rem = Math.max(0, it.price - raised), pct = Math.min(100, Math.round(raised / it.price * 100)), done = rem <= 0;
+      const card = document.createElement('div'); card.className = 'glass-panel rounded-2xl overflow-hidden flex flex-col';
+      const top = document.createElement('div'); top.className = 'relative aspect-[4/3] bg-obsidian-900 flex items-center justify-center';
+      const img = safeImg(it.image);
+      if (img) { const im = document.createElement('img'); im.src = img; im.alt = it.name; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; im.className = 'w-full h-full object-cover'; top.appendChild(im); }
+      else { top.innerHTML = '<svg viewBox="0 0 24 24" class="w-14 h-14 text-gold-500/70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>'; }
+      if (done) { const b = document.createElement('div'); b.className = 'absolute inset-0 bg-black/60 flex items-center justify-center font-royal text-xl font-bold text-gold-300 tracking-widest'; b.textContent = 'GIFTED ✓'; top.appendChild(b); }
+      if (it.sample) { const b = document.createElement('span'); b.className = 'absolute top-2 left-2 px-2 py-1 rounded bg-red-600/80 text-[10px] text-white'; b.textContent = 'SAMPLE — edit in config.js'; top.appendChild(b); }
+      const body = document.createElement('div'); body.className = 'p-4 space-y-3 flex-1 flex flex-col';
+      const h = document.createElement('h3'); h.className = 'font-royal text-base font-bold text-white'; h.textContent = it.name;
+      const bar = document.createElement('div'); bar.className = 'h-2.5 rounded-full bg-white/10 overflow-hidden'; const fill = document.createElement('div'); fill.className = 'h-full bg-gradient-to-r from-gold-600 to-gold-400'; fill.style.width = pct + '%'; bar.appendChild(fill);
+      const meta = document.createElement('div'); meta.className = 'flex justify-between text-[11px] text-gray-400'; const l = document.createElement('span'); l.textContent = money(raised) + ' of ' + money(it.price); const r = document.createElement('span'); r.textContent = done ? 'Fully funded' : pct + '% funded'; meta.append(l, r);
+      body.append(h, bar, meta);
+      const lk = (window.GDWishes && it.url) ? GDWishes.linkEl(it) : null; if (lk) body.appendChild(lk);
+      if (it.note) { const n = document.createElement('p'); n.className = 'text-[11px] text-gray-400'; n.textContent = it.note; body.appendChild(n); }
+      if (!done) {
+        const row = document.createElement('div'); row.className = 'flex flex-wrap gap-2 pt-1';
+        (CFG.wishlistPresets || []).filter((x) => x > 0 && x < rem).forEach((x) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'px-3 py-2 rounded-lg border border-gold-500/40 text-gold-300 text-xs hover:bg-gold-500/10'; b.textContent = money(x); b.onclick = () => gift(it.id, x); row.appendChild(b); });
+        const full = document.createElement('button'); full.type = 'button'; full.className = 'px-3 py-2 rounded-lg bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-white font-bold text-xs'; full.textContent = 'Gift ' + money(rem); full.onclick = () => gift(it.id, rem); row.appendChild(full);
+        const cu = document.createElement('div'); cu.className = 'flex gap-2 mt-auto pt-1';
+        const inp = document.createElement('input'); inp.type = 'number'; inp.min = '1'; inp.inputMode = 'decimal'; inp.placeholder = 'Custom ₹'; inp.className = 'flex-1 min-w-0 bg-obsidian-900 border border-white/10 rounded-lg px-3 py-2 text-xs text-white outline-none focus:border-gold-400';
+        const go = document.createElement('button'); go.type = 'button'; go.className = 'px-3 py-2 rounded-lg border border-gold-500/40 text-gold-300 text-xs'; go.textContent = 'Chip in'; go.onclick = () => gift(it.id, inp.value);
+        cu.append(inp, go); body.append(row, cu);
+      }
+      card.append(top, body); grid.appendChild(card);
+    });
+  }
+  function gift() {}
+  const closeGift = () => { const m = $('#gift-modal'); if (!m) return; m.classList.add('hidden'); m.classList.remove('flex'); };
+  function startWishlist() {
+    renderWishlist();
+    if (Live.ready) Live.db.collection('wishlist').onSnapshot((snap) => { snap.forEach((d) => { const v = Number(d.data().raised); if (!isNaN(v)) wlRaised[d.id] = v; }); renderWishlist(); });
+  }
+
+  /* ---------- Lightbox ---------- */
+  function openLightbox(id) {
+    lbId = id; const src = $('[data-img="' + id + '"]').src;
+    $('#lb-img').src = src; $('#lb-title').textContent = P[id].name; $('#lb-like').setAttribute('data-like', id); renderLike(id, counts[id] || 0);
+    $('#lb-add').setAttribute('data-add', id); syncButtons();
+    const m = $('#lightbox'); m.classList.remove('hidden'); m.classList.add('flex');
+  }
+  const closeLightbox = () => { const m = $('#lightbox'); m.classList.add('hidden'); m.classList.remove('flex'); };
+
+  /* ---------- Daily command ---------- */
+  function renderCommand() {
+    const list = CFG.dailyCommands || [], now = new Date(), day = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 864e5);
+    $('#daily-text').textContent = CFG.pinnedCommand || (list.length ? list[day % list.length] : '');
+    $('#daily-date').textContent = now.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
+    const tick = () => { const n = new Date(), next = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1), s = Math.max(0, Math.floor((next - n) / 1000)), p = (x) => String(x).padStart(2, '0');
+      $('#daily-countdown').textContent = p(Math.floor(s / 3600)) + ':' + p(Math.floor(s % 3600 / 60)) + ':' + p(s % 60); if (s === 0) renderCommand(); };
+    tick(); if (!renderCommand.t) renderCommand.t = setInterval(tick, 1000);
+  }
+
+  /* ---------- Entry audio toggle ---------- */
+  function audioUI() {
+    const a = $('#entry-audio'), btn = $('#audio-btn'); if (!a || !btn) return;
+    const set = () => { btn.setAttribute('aria-pressed', a.paused ? 'false' : 'true'); $('#audio-label').textContent = a.paused ? 'Play welcome' : 'Playing…'; };
+    a.addEventListener('play', set); a.addEventListener('pause', set); a.addEventListener('ended', set); set();
+    btn.addEventListener('click', () => { if (!a.paused) { a.pause(); a.currentTime = 0; } else { a.currentTime = 0; a.play().catch(() => toast('Tap again to play the welcome audio')); } });
+  }
+
+  /* ---------- Locked video preview ---------- */
+  function videoUI() {
+    const v = $('#preview-video'), lock = $('#video-lock'); if (!v) return;
+    v.addEventListener('ended', () => { lock.classList.remove('hidden'); track('video_preview_ended'); });
+    v.addEventListener('play', () => { track('video_preview_play'); lock.classList.add('hidden'); const a = $('#entry-audio'); if (a && !a.paused) a.pause(); });
+    $('#video-replay').addEventListener('click', () => { lock.classList.add('hidden'); v.currentTime = 0; v.play().catch(() => {}); });
+  }
+
+  function vaultFilter(t) {
+    $$('[data-vtype]').forEach((c) => c.classList.toggle('hidden', t !== 'all' && c.getAttribute('data-vtype') !== t));
+    $$('[data-vf]').forEach((b) => b.classList.toggle('bg-gold-500/20', b.getAttribute('data-vf') === t));
+  }
+
+  /* ---------- Misc UI ---------- */
+  function ui() {
+    const mb = $('#mobile-menu-btn'), mm = $('#mobile-menu');
+    mb.addEventListener('click', () => mm.classList.toggle('hidden'));
+    $$('.mobile-nav-link').forEach((l) => l.addEventListener('click', () => mm.classList.add('hidden')));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closePay(); closeCart(); closeShare(); closeLightbox(); } });
+    $('#lightbox').addEventListener('click', (e) => { if (e.target.id === 'lightbox') closeLightbox(); });
+    try { if (window.lucide) lucide.createIcons(); } catch (e) {}
+  }
+
+  window.GD = { renderWishlist, CFG, Live, P, $, $$, toast, money, copy, store, track, payModal, renderCart, syncButtons, renderLike, like, counts, openCart, closeCart, toggle, isMobile };
+  window.App = { gift, closeGift, vaultFilter, like, share, closeShare, copyLink, toggle, openCart, closeCart, checkout, tributePay, fundPay, payModal, closePay, openLightbox, closeLightbox, copy };
+  window.addEventListener('DOMContentLoaded', async () => {
+    initAnalytics(); ui(); renderCommand(); renderCart(); renderFund();
+    await initLive(); startWishlist(); startLikes(); startComments();
+    try { if (window.GDMembers) GDMembers.init(window.GD); } catch (e) { console.warn('members module failed', e); }
+  });
+})();
+
+</script>
+<script src="members.js"></script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>

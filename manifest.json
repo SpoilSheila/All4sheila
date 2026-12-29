@@ -1,0 +1,29 @@
+{
+  "name": "Goddess Sheila — Official Tribute Shrine",
+  "short_name": "Goddess Sheila",
+  "description": "Official tribute shrine: photo collection, tribute walls, First Home Fund, socials.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0507",
+  "theme_color": "#D2042D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
