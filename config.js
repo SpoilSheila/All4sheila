@@ -21,7 +21,14 @@ window.SITE_OVERRIDES = {
   live: { agoraAppId: "" },
 
   // Paste the Firebase web config of the NEW goddess-sheila project here (see SETUP-SHEILA.md). null = demo mode.
-  firebase: null,
+  firebase: {
+    apiKey: "AIzaSyB_By5ChzNP6-QCn5KdQRK9SoahlBfXFcQ",
+    authDomain: "sheila-4562c.firebaseapp.com",
+    projectId: "sheila-4562c",
+    storageBucket: "sheila-4562c.firebasestorage.app",
+    messagingSenderId: "721359520463",
+    appId: "1:721359520463:web:814956ce0337bfaf50edba"
+  },
 
   // PRICES in pounds (£) for each photo download. Edit the numbers freely.
   products: {
